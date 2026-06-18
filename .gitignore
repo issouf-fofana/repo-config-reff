@@ -1,0 +1,5 @@
+__pycache__/
+a_traiter/
+csv_genere/
+*.xLSx
+*.xlsx
